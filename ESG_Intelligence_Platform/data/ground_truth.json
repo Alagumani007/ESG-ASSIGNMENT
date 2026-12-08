@@ -1,0 +1,38 @@
+{
+ "facts": [
+  ["electricity", null, 4850000], ["water", null, 38200], ["diesel", null, 125000], ["waste", null, 640],
+  ["waste_landfilled", null, 85], ["employees", null, 1240], ["female_pct", null, 31], ["ltifr", null, 0.42],
+  ["fatalities", null, 0], ["independent_directors_pct", null, 50], ["revenue", null, 920],
+  ["policy_anticorruption", null, 1], ["policy_whistleblower", null, 1],
+  ["electricity", "Chennai", 3100000], ["water", "Chennai", 24000], ["diesel", "Chennai", 80000],
+  ["electricity", "Pune", 1750000], ["water", "Pune", 14200], ["diesel", "Pune", 45000],
+  ["natural_gas", null, 18000], ["training_hours", null, 22], ["board_female_pct", null, 25],
+  ["policy_humanrights", null, 0], ["water", null, 41500]
+ ],
+ "questions": [
+  {"q": "What was the total electricity consumption in FY2024-25?", "expect": "4,850,000"},
+  {"q": "How much power was purchased at the Chennai plant in FY2024-25?", "expect": "3,100,000"},
+  {"q": "State the quantity of diesel used in FY2024-25.", "expect": "125,000"},
+  {"q": "What is the company's headcount?", "expect": "1,240"},
+  {"q": "What proportion of staff are female?", "expect": "31"},
+  {"q": "Provide the LTIFR for FY2024-25.", "expect": "0.42"},
+  {"q": "How many deaths at work occurred?", "expect": "0"},
+  {"q": "What was the total waste generated?", "expect": "640"},
+  {"q": "How much water did the company consume in FY2024-25?", "expect": "CONFLICT"},
+  {"q": "Does the company have an anti-bribery policy?", "expect": "Yes"},
+  {"q": "Can employees report misconduct anonymously?", "expect": "Yes"},
+  {"q": "Does the company have a human rights policy?", "expect": "No"},
+  {"q": "What share of the board are women directors?", "expect": "25"},
+  {"q": "Report the average learning and development hours for staff.", "expect": "22"},
+  {"q": "What was the turnover of the business?", "expect": "920"},
+  {"q": "What is the target for supplier emissions by 2030?", "expect": "Insufficient evidence"},
+  {"q": "What are the Scope 1 emissions for FY2024-25?", "expect": "Insufficient evidence"},
+  {"q": "Which biodiversity sites are near your operations?", "expect": "Insufficient evidence"},
+  {"q": "What was the electricity consumption in FY2021-22?", "expect": "Insufficient evidence"},
+  {"q": "How many cybersecurity breaches happened?", "expect": "Insufficient evidence"}
+ ],
+ "calculations": [
+  ["electricity", 4850, "MWh", "FY2024-25", 3443.5], ["diesel", 125000, "litres", "FY2024-25", 332.694],
+  ["petrol", 1000, "L", null, 2.354], ["waste_landfilled", 85, "tonnes", null, 44.245], ["natural_gas", 18000, "m3", null, 36.474]
+ ]
+}

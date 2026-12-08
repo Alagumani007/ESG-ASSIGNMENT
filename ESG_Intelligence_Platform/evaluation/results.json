@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic (4 documents, 24 facts, 20 questions, 5 calculations); LLM off",
+  "extraction_recall": 1.0,
+  "extraction_precision": 1.0,
+  "autofill_accuracy": 1.0,
+  "evidence_coverage": 0.75,
+  "validation_pass_rate": 0.933,
+  "calculation_correctness": 1.0,
+  "agent_success_rate": 1.0,
+  "stress_test": "1000 questions answered in 0.8 s",
+  "wrong_answers": []
+}

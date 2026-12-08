@@ -1,0 +1,38 @@
+{
+ "note": "Simplified, illustrative mapping for automated gap screening. Not a complete rendering of any standard and not legal assurance. Set applicable/material per company.",
+ "frameworks": {
+  "BRSR": [
+   {"code":"BRSR P6 E1","metric":"electricity","applicable":true,"material":true},
+   {"code":"BRSR P6 E3","metric":"water","applicable":true,"material":true},
+   {"code":"BRSR P6 E7","metric":"scope1","applicable":true,"material":true},
+   {"code":"BRSR P6 E7","metric":"scope2","applicable":true,"material":true},
+   {"code":"BRSR P6 E9","metric":"waste","applicable":true,"material":true},
+   {"code":"BRSR A-IV","metric":"employees","applicable":true,"material":true},
+   {"code":"BRSR P3 E11","metric":"ltifr","applicable":true,"material":true},
+   {"code":"BRSR P1","metric":"policy_anticorruption","applicable":true,"material":true,"required_policy":true},
+   {"code":"BRSR P1","metric":"policy_whistleblower","applicable":true,"material":true,"required_policy":true},
+   {"code":"BRSR P5","metric":"policy_humanrights","applicable":true,"material":true,"required_policy":true}
+  ],
+  "GRI": [
+   {"code":"GRI 302-1","metric":"electricity","applicable":true,"material":true},
+   {"code":"GRI 303-5","metric":"water","applicable":true,"material":true},
+   {"code":"GRI 305-1","metric":"scope1","applicable":true,"material":true},
+   {"code":"GRI 305-2","metric":"scope2","applicable":true,"material":true},
+   {"code":"GRI 305-3","metric":"scope3","applicable":true,"material":false},
+   {"code":"GRI 306-3","metric":"waste","applicable":true,"material":true},
+   {"code":"GRI 405-1","metric":"female_pct","applicable":true,"material":true},
+   {"code":"GRI 403-9","metric":"fatalities","applicable":true,"material":true}
+  ],
+  "IFRS S2": [
+   {"code":"IFRS S2 29(a)","metric":"scope1","applicable":true,"material":true},
+   {"code":"IFRS S2 29(a)","metric":"scope2","applicable":true,"material":true},
+   {"code":"IFRS S2 29(a)","metric":"scope3","applicable":true,"material":true}
+  ],
+  "ESRS": [
+   {"code":"ESRS E1-6","metric":"scope1","applicable":false,"material":true},
+   {"code":"ESRS E3-4","metric":"water","applicable":false,"material":true},
+   {"code":"ESRS S1-9","metric":"female_pct","applicable":false,"material":true},
+   {"code":"ESRS G1-1","metric":"policy_whistleblower","applicable":false,"material":true,"required_policy":true}
+  ]
+ }
+}

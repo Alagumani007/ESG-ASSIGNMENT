@@ -1,0 +1,20 @@
+{
+  "version": "2026.12",
+  "note": "Check each factor against the official publication before using results outside a demo. Edit this file to change factors.",
+  "factors": [
+    {"id": "grid_in_fy2425", "activity": "electricity", "year": "FY2024-25", "scope": "Scope 2 (location)", "unit": "kWh", "kgco2e_per_unit": 0.710,
+     "source": "CEA CO2 Baseline Database v21.0, weighted average (provisional)", "url": "https://cea.nic.in/api/cdm-report-version/view-pdf/en/78", "checked_via": "https://reclimatize.in/india-grid-emission-factor-cea-ccts/", "applicability": "India grid, FY2024-25. CO2 only."},
+    {"id": "grid_in_fy2324", "activity": "electricity", "year": "FY2023-24", "scope": "Scope 2 (location)", "unit": "kWh", "kgco2e_per_unit": 0.727,
+     "source": "CEA CO2 Baseline Database, FY2023-24 weighted average", "url": "https://cea.nic.in/api/cdm-report-version/view-pdf/en/78", "checked_via": "https://reclimatize.in/india-grid-emission-factor-cea-ccts/", "applicability": "India grid, FY2023-24. CO2 only."},
+    {"id": "diesel_2026", "activity": "diesel", "scope": "Scope 1", "unit": "L", "kgco2e_per_unit": 2.66155,
+     "source": "UK DESNZ/DEFRA 2026, diesel (100% mineral)", "url": "https://secrreporting.co.uk/tools/defra-conversion-factors", "applicability": "Combustion. UK dataset used as proxy outside UK."},
+    {"id": "petrol_2026", "activity": "petrol", "scope": "Scope 1", "unit": "L", "kgco2e_per_unit": 2.35372,
+     "source": "UK DESNZ/DEFRA 2026, petrol (100% mineral)", "url": "https://secrreporting.co.uk/tools/defra-conversion-factors", "applicability": "Combustion. UK dataset used as proxy outside UK."},
+    {"id": "natgas_2026", "activity": "natural_gas", "scope": "Scope 1", "unit": "m3", "kgco2e_per_unit": 2.02633,
+     "source": "UK DESNZ/DEFRA 2026, natural gas", "url": "https://secrreporting.co.uk/tools/defra-conversion-factors", "applicability": "Combustion. UK dataset used as proxy outside UK."},
+    {"id": "lpg_2026", "activity": "lpg", "scope": "Scope 1", "unit": "L", "kgco2e_per_unit": 1.55713,
+     "source": "UK DESNZ/DEFRA 2026, LPG", "url": "https://secrreporting.co.uk/tools/defra-conversion-factors", "applicability": "Combustion, litres only."},
+    {"id": "waste_landfill_2025", "activity": "waste_landfilled", "scope": "Scope 3 (Cat. 5)", "unit": "t", "kgco2e_per_unit": 520.5327,
+     "source": "UK DESNZ/DEFRA 2025, commercial & industrial waste to landfill", "url": "https://www.sustainmetrics.net/factors/defra/2025/waste-disposal", "applicability": "Landfilled C&I waste. UK proxy."}
+  ]
+}

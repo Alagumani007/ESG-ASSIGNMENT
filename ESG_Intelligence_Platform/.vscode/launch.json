@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Run ESG Dashboard", "type": "debugpy", "request": "launch", "module": "streamlit",
+     "args": ["run", "app.py"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "Run API", "type": "debugpy", "request": "launch", "module": "uvicorn",
+     "args": ["backend.main:app", "--reload"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+  ]
+}
